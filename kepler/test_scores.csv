@@ -1,0 +1,2 @@
+model,balancing,params,precision,recall,f1,roc_auc
+Neural Network,undersample,"{'layers': (64, 32)}",0.8938356164383562,0.9490909090909091,0.9206349206349206,0.9795717505634861
