@@ -1,7 +1,7 @@
 # Kepler exoplanet candidate classification and planet-type grouping
 
 ML Lab AIC 221-L open-ended lab, Iqra University.
-Group: Fasih Asim (64803), Hamza Raheel (64768), Tahir Ali (64606), Yousuf Aamir (64519).
+Group: Fasih Asim, Hamza Raheel, Tahir Ali, Yousuf Aamir.
 Instructor: Sir Sartaj Ahmed.
 
 ## What is in this folder

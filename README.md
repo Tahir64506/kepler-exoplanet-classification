@@ -4,12 +4,10 @@ ML Lab AIC 221-L, Open-Ended Lab, Iqra University.
 
 ## Group
 
-| Name | ID |
-|---|---|
-| Fasih Asim | 64803 |
-| Hamza Raheel | 64768 |
-| Tahir Ali | 64606 |
-| Yousuf Aamir | 64519 |
+- Fasih Asim
+- Hamza Raheel
+- Tahir Ali
+- Yousuf Aamir
 
 Instructor: Sir Sartaj Ahmed
 
@@ -46,7 +44,7 @@ Other findings:
 | Folder | Content |
 |---|---|
 | `kepler/` | Code, NASA data file, saved result CSVs and charts, Streamlit demo page |
-| `report/` | Final report (`Kepler_OEL_Final.docx`) and slides (`Kepler_Exoplanet_Classification_and_Grouping.pdf`) |
+| `report/` | Final report (`Kepler_OEL_Final.docx`) and slides (`Kepler_Exoplanet_Classification_and_Grouping.pptx`) |
 
 ## How to run
 
