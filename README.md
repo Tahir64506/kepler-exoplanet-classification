@@ -43,10 +43,20 @@ Other findings:
 
 | Folder | Content |
 |---|---|
-| `kepler/` | Code, NASA data file, saved result CSVs and charts, Streamlit demo page |
+| `kepler/` | Code, NASA data file, saved result CSVs and charts, Streamlit demo page, Google Colab notebook with a Gradio demo |
 | `report/` | Final report (`Kepler_OEL_Final.docx`) and slides (`Kepler_Exoplanet_Classification_and_Grouping.pptx`) |
 
 ## How to run
+
+### Google Colab (whole project, Gradio demo)
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Tahir64506/kepler-exoplanet-classification/blob/main/kepler/Kepler_OEL_Colab.ipynb)
+
+`kepler/Kepler_OEL_Colab.ipynb` holds every script and runs the whole project in one notebook, ending in a Gradio demo with the same four tabs as the Streamlit page. Run the cells from the top: the notebook fetches the data and saved results from this repo, writes the scripts with `%%writefile` and shows the charts after each step. The Gradio cell prints a public link.
+
+By default the three long steps (overfitting, models with cross-validation, semi-supervised EM) are skipped and the saved results are shown. Set `RUN_LONG = True` in the setup cell to run them again (30 minutes or more).
+
+### On your own computer
 
 Python 3.10 or newer. The scripts read and write files in the current folder, so run everything from inside `kepler`.
 
@@ -62,7 +72,7 @@ To rerun all experiments, use `python experiment.py` inside `kepler`. It takes 3
 
 ## Kumo Tabular reference run
 
-Kumo Tabular is a pretrained NVIDIA model for a single table. It needs a GPU and Hugging Face access, so it was run once in Google Colab on a T4 GPU, on the same split. Upload `kumo_reference.py`, `kumo_plots.py`, `data_prep.py` and the CSV to Colab, then run:
+Kumo Tabular is a pretrained NVIDIA model for a single table. It needs a GPU and Hugging Face access, so it was run once in Google Colab on a T4 GPU, on the same split. In the Colab notebook it is step 5: by default the notebook uses the saved `kumo_test_predictions.csv` (so Run all works on any runtime), and `RUN_KUMO = True` on a GPU runtime runs it again. To run the script by hand, upload `kumo_reference.py`, `kumo_plots.py`, `data_prep.py` and the CSV to Colab, then run:
 
     pip install structured-data-models
     python kumo_reference.py

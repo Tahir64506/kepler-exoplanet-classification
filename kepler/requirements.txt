@@ -6,3 +6,4 @@ matplotlib
 tensorflow
 minisom
 streamlit
+gradio

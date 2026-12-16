@@ -18,11 +18,16 @@ Instructor: Sir Sartaj Ahmed.
 | `rank_candidates.py` | Planet probability for every CANDIDATE row. |
 | `experiment.py` | Runs every step above in order. |
 | `app.py` | Streamlit page that shows the results. |
+| `Kepler_OEL_Colab.ipynb` | The whole project in one Google Colab notebook, ending in a Gradio demo (same four tabs as `app.py`). |
 | `kumo_reference.py`, `kumo_plots.py` | Extra reference run with NVIDIA Kumo Tabular (needs a GPU, see below). |
 | `best_model.json` | The setting that won cross-validation (neural network, undersampling). |
 | `*.csv`, `*.png` | Saved results and charts used in the report and slides. |
 
 ## Run it
+
+In Google Colab: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Tahir64506/kepler-exoplanet-classification/blob/main/kepler/Kepler_OEL_Colab.ipynb) (the notebook fetches the data and saved results from this repo; set `RUN_LONG = True` in its setup cell to re-run the 30-minute steps, `RUN_KUMO = True` on a GPU runtime to re-run Kumo).
+
+On your own computer:
 
 Python 3.10 or newer. The saved results were produced with Python 3.13, numpy 2.5, pandas 3.0, scikit-learn 1.9 and TensorFlow 2.22.
 
@@ -43,7 +48,7 @@ Other findings: class balancing had a small effect, semi-supervised EM scored lo
 
 ## Kumo Tabular reference run
 
-Kumo needs a GPU and Hugging Face access, so we ran it in Google Colab (T4 GPU):
+Kumo needs a GPU and Hugging Face access, so we ran it in Google Colab (T4 GPU). The Colab notebook runs it as step 5 when `RUN_KUMO = True`; by hand:
 
     pip install structured-data-models
     python kumo_reference.py
