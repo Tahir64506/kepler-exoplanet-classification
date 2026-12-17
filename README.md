@@ -2,6 +2,8 @@
 
 ML Lab AIC 221-L, Open-Ended Lab, Iqra University.
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Tahir64506/kepler-exoplanet-classification/blob/main/kepler/Kepler_OEL_Colab.ipynb) [![Run with Streamlit](https://img.shields.io/badge/Run%20with-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](#on-your-own-computer)
+
 ## Group
 
 - Fasih Asim
